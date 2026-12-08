@@ -4,14 +4,18 @@ Jogo de tiro em primeira pessoa para navegador, com bots de treino em uma arena 
 
 ## Jogar
 
-[Abrir NEON//ARENA 3D](https://rawcdn.githack.com/Heitorau/jogo--chetear-/b712077c2b0a4db241c74d4c1b220724028b7e2e/index.html)
+[Abrir o jogo](https://rawcdn.githack.com/Heitorau/jogo--chetear-/4538e319853d1e3b35c88e48fcaa95bf785d1f18/index.html)
 
 ## Controles
 
 - **WASD**: mover
-- **Segure e arraste o botão esquerdo do mouse**: olhar ao redor
+- **Mouse travado ao entrar**: olhar ao redor
 - **Clique esquerdo**: atirar
+- **1**: rifle principal
+- **2**: pistola secundária
+- **3**: faca
+- **R**: recarregar
 - **Shift**: correr
-- **Esc**: pausar
+- **Esc**: pausar e liberar o mouse
 
-O motor 3D está incluído neste repositório. O jogo precisa de WebGL habilitado no navegador.
+Three.js está incluído no repositório; o navegador precisa ter WebGL ativado.
