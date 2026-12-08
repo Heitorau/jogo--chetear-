@@ -53,7 +53,7 @@ label{display:block;font:9px 'DM Mono';letter-spacing:.1em;color:var(--muted);ma
 (function(){
 if(!window.THREE){document.getElementById('introtitle').textContent='3D indisponível';document.getElementById('introtext').textContent='O navegador não carregou a biblioteca 3D. Verifique a conexão e recarregue a página.';return}
 const T=THREE, canvas=document.getElementById('game'), stage=document.querySelector('.stage');
-const renderer=new T.WebGLRenderer({canvas:canvas,antialias:true});renderer.setPixelRatio(Math.min(devicePixelRatio,2));renderer.shadowMap.enabled=true;renderer.shadowMap.type=T.PCFSoftShadowMap;renderer.outputColorSpace=T.SRGBColorSpace;
+let renderer;try{renderer=new T.WebGLRenderer({canvas:canvas,antialias:true})}catch(error){document.getElementById('introtitle').textContent='3D bloqueado pelo navegador';document.getElementById('introtext').textContent='Este navegador não conseguiu iniciar WebGL. Abra o jogo no Chrome ou Edge com aceleração de hardware ativada.';const enterButton=document.getElementById('enter');enterButton.textContent='WEBGL INDISPONÍVEL';enterButton.disabled=true;return}renderer.setPixelRatio(Math.min(devicePixelRatio,2));renderer.shadowMap.enabled=true;renderer.shadowMap.type=T.PCFSoftShadowMap;renderer.outputColorSpace=T.SRGBColorSpace;
 const scene=new T.Scene();scene.background=new T.Color(0x0a141b);scene.fog=new T.Fog(0x0a141b,20,64);
 const camera=new T.PerspectiveCamera(76,1,.08,100);camera.rotation.order='YXZ';camera.position.set(0,1.68,8);
 scene.add(new T.HemisphereLight(0x9bc4ce,0x18201e,2.0));const keylight=new T.DirectionalLight(0xd9f4ff,2.4);keylight.position.set(-7,13,6);keylight.castShadow=true;keylight.shadow.mapSize.set(1024,1024);scene.add(keylight);
@@ -92,6 +92,8 @@ document.getElementById('difficulty').onchange=e=>bots.forEach(b=>b.speed=(.8+Ma
 })();
 </script>
 </body></html>
+
+
 
 
 
