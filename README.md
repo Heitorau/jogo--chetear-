@@ -4,7 +4,7 @@ Jogo de tiro em primeira pessoa para navegador, com bots de treino em uma arena 
 
 ## Jogar
 
-[Abra o jogo no navegador](https://htmlpreview.github.io/?https://github.com/Heitorau/jogo--chetear-/blob/main/index.html)
+[Abra o jogo no navegador](https://rawcdn.githack.com/Heitorau/jogo--chetear-/20dde2e2b0cce5a068a49369132b861e80617783/index.html)
 
 ## Controles
 
