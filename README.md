@@ -1,21 +1,20 @@
 # NEON//ARENA 3D
 
-Jogo de tiro em primeira pessoa para navegador, com bots de treino em uma arena 3D.
+Jogo FPS em primeira pessoa para navegador, com arena 3D, casas, árvores, escadas, bots e rastros de tiro.
 
 ## Jogar
 
-[Abrir o jogo](https://rawcdn.githack.com/Heitorau/jogo--chetear-/4538e319853d1e3b35c88e48fcaa95bf785d1f18/index.html)
+[Abrir o jogo](https://rawcdn.githack.com/Heitorau/jogo--chetear-/ed25334564fab99399b6a2e4caaf0565b035dbf1/index.html)
 
 ## Controles
 
 - **WASD**: mover
-- **Mouse travado ao entrar**: olhar ao redor
-- **Clique esquerdo**: atirar
+- **Mouse**: olhar ao redor (preso à arena ao iniciar; Esc pausa e libera)
+- **Botão esquerdo**: atirar; segure para disparo contínuo
 - **1**: rifle principal
 - **2**: pistola secundária
 - **3**: faca
 - **R**: recarregar
 - **Shift**: correr
-- **Esc**: pausar e liberar o mouse
 
-Three.js está incluído no repositório; o navegador precisa ter WebGL ativado.
+O motor Three.js está incluído no repositório. O navegador precisa de WebGL habilitado.
